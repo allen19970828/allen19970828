@@ -1,4 +1,4 @@
-# Hi, I'm Allen Yu (俞良澄)
+# Hi, I'm Allen Yu 👋
 
 <p align="left">
   <img src="https://img.shields.io/badge/Domain-EdTech%20%26%20Psychometrics-2563EB?style=flat-square">
@@ -7,43 +7,47 @@
   <img src="https://img.shields.io/badge/Background-Music%20%26%20Education-7C3AED?style=flat-square">
 </p>
 
-> **以測驗理論定義問題，以資料分析驗證假設，以軟體工程建構系統，以資安思維管理風險。**
->
-> _Combining psychometrics, data analysis, software engineering, and cybersecurity to build evidence-based educational systems._
+> **Defining problems through psychometrics, validating assumptions through data, building solutions through software engineering, and managing risks through cybersecurity.**
 
 ---
 
-## 👨‍💻 Profile | 專業定位
+## About Me
 
-我具備教育資訊與測驗統計碩士背景，研究專長涵蓋
-**認知診斷模式（CDM）**、**試題反應理論（IRT）**、古典測驗理論（CTT），
-以及 Q-Matrix 分析。
+I am an educational technology and psychometrics specialist with a master's degree in educational information and measurement.
 
-在工程實作方面，我使用 PHP、Laravel、Python 與 R，
-進行教育系統開發、測驗資料分析與研究流程建置；
-並結合資訊安全知識，關注 Web 應用安全、網路防禦與系統風險控制。
+My academic and professional interests include:
 
-同時具備音樂學士與國民小學教師背景，
-曾將音樂認知、節奏表現與認知診斷模式整合於研究之中，
-形成橫跨教育、測量、軟體工程與音樂的跨域專業。
+- Cognitive Diagnostic Models (CDMs)
+- Item Response Theory (IRT)
+- Classical Test Theory (CTT)
+- Q-Matrix and Q-Tensor analysis
+- Educational data analysis
+- Learning analytics
+- Assessment system development
 
----
+In software development, I use PHP, Laravel, Python, and R to build educational applications, automate research workflows, and analyze assessment data.
 
-## 🎯 Areas of Expertise | 專業領域
+I also have training in cybersecurity and apply secure design principles to web applications, data processing workflows, and educational information systems.
 
-| Domain                         | Expertise                                                            |
-| :----------------------------- | :------------------------------------------------------------------- |
-| **Psychometrics & Assessment** | IRT, CDM, CTT, Q-Matrix, Q-Tensor, cognitive diagnostic assessment   |
-| **Educational Data Analysis**  | Statistical analysis, learning analytics, assessment data processing |
-| **Software Development**       | PHP, Laravel, Python, R, full-stack web application development      |
-| **Cybersecurity**              | Web security, network defense, secure system design                  |
-| **Music & Education**          | Piano, music cognition, rhythm assessment, elementary education      |
+With an academic background in music and professional experience in education, I am particularly interested in interdisciplinary applications that connect psychometrics, software engineering, music cognition, and educational practice.
 
 ---
 
-## 🛠 Technology Stack | 技術棧
+## Areas of Expertise
 
-### Development & Data
+| Domain | Areas |
+| :--- | :--- |
+| **Psychometrics and Assessment** | IRT, CDM, CTT, Q-Matrix, Q-Tensor, cognitive diagnostic assessment |
+| **Educational Data Science** | Statistical analysis, learning analytics, assessment data processing |
+| **Software Engineering** | Full-stack development, web applications, API development, workflow automation |
+| **Cybersecurity** | Web security, network defense, secure system design |
+| **Music and Education** | Piano, music cognition, rhythm assessment, elementary education |
+
+---
+
+## Technology Stack
+
+### Programming and Development
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -58,101 +62,157 @@
 
 ### Research Methods
 
-`IRT` `CDM` `CTT` `Q-Matrix` `Q-Tensor`  
-`Learning Analytics` `Educational Measurement` `Cognitive Diagnosis`
+`Item Response Theory`  
+`Cognitive Diagnostic Models`  
+`Classical Test Theory`  
+`Q-Matrix Analysis`  
+`Q-Tensor Analysis`  
+`Learning Analytics`  
+`Educational Measurement`  
+`Cognitive Diagnosis`
 
 ---
 
-## 💼 Experience | 專業經歷
+## Professional Experience
 
-### 🔬 Research & Assessment | 研究與測驗
+### Research and Assessment
 
-**Research Assistant｜測驗統計與適性學習研究中心**
+#### Research Assistant  
+**Center for Testing, Statistics, and Adaptive Learning Research**
 
-- 參與縣市學生能力檢測相關研究與專案執行。
-- 協助教育測驗、學生能力分析及研究資料處理。
+- Participated in county-wide student learning competency assessment projects.
+- Supported educational assessment research and student competency analysis.
+- Assisted with research data processing, statistical analysis, and project implementation.
 
-**Project Assistant｜教育資訊與測驗統計研究所**
+#### Project Assistant  
+**Graduate Institute of Educational Information and Measurement**
 
-參與以下研究與教育科技專案：
+Participated in projects related to:
 
-- 教育大數據學習分析
-- 高層次數學能力系統
-- 數位內容充實計畫
-
-### 🏫 Teaching & Administration | 教育與行政
-
-**Proxy Teacher & Homeroom Teacher｜臺中市豐洲、石角、東勢國小**
-
-- 擔任國民小學代理教師及班級導師。
-- 參與音樂教學、科展指導與午餐委員會相關工作。
-
-**Administrative Assistant｜國立臺中教育大學**
-
-曾任職或協助以下行政單位：
-
-- 主計室
-- 進修推廣部
-- 音樂學系
+- Educational big data and learning analytics
+- Higher-order mathematics competency assessment systems
+- Digital learning content development
+- Educational technology research and implementation
 
 ---
 
-## 📚 Research & Publications | 研究與著作
+### Teaching and Administration
+
+#### Substitute Teacher and Homeroom Teacher  
+**Fengzhou Elementary School, Shijiao Elementary School, and Dongshi Elementary School**
+
+- Served as an elementary school substitute teacher and homeroom teacher.
+- Taught music and other elementary-level subjects.
+- Coached students in science fair projects.
+- Participated in school lunch committee operations and administrative work.
+
+#### Administrative Assistant  
+**National Taichung University of Education**
+
+Provided administrative support for:
+
+- Office of Accounting
+- Division of Continuing and Extension Education
+- Department of Music
+
+---
+
+## Education
+
+### Master of Science  
+**Educational Information and Measurement**  
+National Taichung University of Education
+
+### Bachelor of Arts  
+**Music**  
+National Taichung University of Education
+
+---
+
+## Professional Training
+
+### Educational Big Data Micro-Program  
+National Taichung University of Education
+
+### Legal Studies Credit Program  
+National Open University
+
+Coursework included:
+
+- Administrative Law
+- Civil Law
+- Criminal Law
+- Commercial Law
+
+### Generative AI and Full-Stack Development Program  
+Workforce Development Agency, Ministry of Labor
+
+- Completed professional training in generative AI and full-stack development.
+- Ranked **2nd** in the program.
+
+---
+
+## Certifications
+
+### iPAS Information Security Engineer — Basic Level  
+Industrial Development Administration, Ministry of Economic Affairs
+
+### Elementary School Teacher Certificate  
+Ministry of Education
+
+---
+
+## Research and Publications
 
 ### Journal Article
 
-- **2025** — _Validation of Music Rhythm Cognitive Diagnostic Test_  
-  Published in _Test and Counseling_.
+**Validation of Music Rhythm Cognitive Diagnostic Test**  
+*Test and Counseling*, 2025
 
 ### Master's Thesis
 
-- **2024** — _Application of Cognitive Diagnostic Models in Music Rhythm Performance_
+**Application of Cognitive Diagnostic Models in Music Rhythm Performance**  
+2024
 
 ### Conference Paper
 
-- **2023** — _Math Interactive Items with Financial Contexts on Learning Outcomes_
+**Math Interactive Items with Financial Contexts on Learning Outcomes**  
+2023
 
 ---
 
-## 🎓 Education | 學歷
+## Current Interests
 
-- **M.S. in Educational Information and Measurement**  
-  National Taichung University of Education  
-  國立臺中教育大學 教育資訊與測驗統計研究所
+I am currently interested in projects involving:
 
-- **B.A. in Music**  
-  National Taichung University of Education  
-  國立臺中教育大學 音樂學系
-
----
-
-## 📖 Professional Training | 專業進修
-
-- **Educational Big Data Micro-program**  
-  教育大數據微學程
-
-- **Law Credit Program**  
-  Administrative Law, Civil Law, Criminal Law, and Commercial Law  
-  國立空中大學律師學分班
-
-- **Generative AI & Full-Stack Development Program**  
-  Workforce Development Agency｜勞動部生成式 AI 與全端程式設計  
-  **Ranked 2nd**
+- Psychometric modeling and assessment analytics
+- Cognitive diagnostic assessment systems
+- Educational data platforms
+- AI-assisted educational applications
+- Secure web-based assessment systems
+- Automated research and reporting workflows
+- Interdisciplinary applications of music cognition and educational measurement
 
 ---
 
-## 📜 Certifications | 專業證照
+## GitHub Statistics
 
-- 🛡️ **iPAS Information Security Engineer — Basic Level**  
-  經濟部產業人才能力鑑定 資訊安全工程師初級
-
-- 🍎 **Elementary School Teacher Certificate**  
-  教育部國民小學教師證書
-
+<p align="left">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical"
+    alt="Allen Yu's GitHub statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical"
+    alt="Allen Yu's most frequently used programming languages"
+  />
+</p>
 
 ---
 
-## 📫 Contact | 聯繫方式
+## Contact
 
 - **Email:** [allen199970828@gmail.com](mailto:allen199970828@gmail.com)
-- **Technical Notes & Portfolio:** [HackMD — Allen Yu](https://hackmd.io/@AllenYU1997)
+- **Technical Notes and Portfolio:** [HackMD — Allen Yu](https://hackmd.io/@AllenYU1997)
