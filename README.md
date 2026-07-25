@@ -195,22 +195,6 @@ I am currently interested in projects involving:
 
 ---
 
-## GitHub Statistics
-
-<p align="left">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical"
-    alt="Allen Yu's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical"
-    alt="Allen Yu's most frequently used programming languages"
-  />
-</p>
-
----
 
 ## Contact
 
